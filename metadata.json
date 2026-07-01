@@ -1,0 +1,6 @@
+{
+  "name": "Salario Integral Nominus",
+  "description": "Calculadora avanzada de salario integral en Venezuela bajo la LOTTT, adaptada para empresas, contadores y gestores de nómina con simulación dual, Sentencia 523, indemnizaciones y generación de FAOV.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
